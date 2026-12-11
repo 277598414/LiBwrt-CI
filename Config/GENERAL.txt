@@ -1,11 +1,10 @@
 #科学插件调整
-# CONFIG_PACKAGE_luci-app-openclash=y
+CONFIG_PACKAGE_luci-app-openclash=y
 #增加插件
 # CONFIG_PACKAGE_luci-app-autoreboot=y
 CONFIG_PACKAGE_luci-app-gecoosac=y
-# CONFIG_PACKAGE_luci-app-mini-diskmanager=y
+# CONFIG_PACKAGE_luci-app-diskmanager=y
 # CONFIG_PACKAGE_luci-app-natmapt=y
-# CONFIG_PACKAGE_luci-app-partexp=y
 # CONFIG_PACKAGE_luci-app-samba4=y
 # CONFIG_PACKAGE_luci-app-upnp=y
 # CONFIG_PACKAGE_luci-app-wolultra=y
@@ -81,7 +80,7 @@ CONFIG_PACKAGE_kmod-veth=y
 CONFIG_PACKAGE_kmod-wireguard=y
 #组件调整
 CONFIG_PACKAGE_autocore=y
-CONFIG_PACKAGE_automount=y
+CONFIG_PACKAGE_automount=n
 CONFIG_PACKAGE_blkid=y
 CONFIG_PACKAGE_cfdisk=y
 CONFIG_PACKAGE_cgdisk=y
@@ -124,3 +123,4 @@ CONFIG_PACKAGE_usbutils=y
 CONFIG_PACKAGE_xz-utils=y
 #增加插件
 CONFIG_PACKAGE_luci-app-ttyd=y
+CONFIG_PACKAGE_block-mount=m
